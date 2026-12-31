@@ -12,10 +12,10 @@
 
 ### ✍️ Latest articles
 <!-- MEDIUM-POSTS:START -->
+- [One Setup to Rule Them All, Part 1](https://medium.com/kotlin-academy/one-setup-to-rule-them-all-part-1-9e8292b1edbe?source=rss-8b2f28edbdea------2)
 - [⁧تاب‌آوری در برابر خودمون: استراتژی‌هایی از مسابقه‌ی «Alone»](https://medium.com/@kaaveh/%D8%AA%D8%A7%D8%A8-%D8%A2%D9%88%D8%B1%DB%8C-%D8%AF%D8%B1-%D8%A8%D8%B1%D8%A7%D8%A8%D8%B1-%D8%AE%D9%88%D8%AF%D9%85%D9%88%D9%86-%D8%A7%D8%B3%D8%AA%D8%B1%D8%A7%D8%AA%DA%98%DB%8C-%D9%87%D8%A7%DB%8C%DB%8C-%D8%A7%D8%B2-%D9%85%D8%B3%D8%A7%D8%A8%D9%82%D9%87-%DB%8C-alone-24e52c5f3a0b?source=rss-8b2f28edbdea------2)
 - [Cognitive Debt: Staying Sharp When AI Writes Most of Your Code](https://pub.towardsai.net/cognitive-debt-4c8dddd696c8?source=rss-8b2f28edbdea------2)
 - [Debugging Jetpack Compose &lpar;Based on true story! &rpar;](https://proandroiddev.com/debugging-jetpack-compose-based-on-true-story-5592eb01e0?source=rss-8b2f28edbdea------2)
-- [Kotlin scope functions for dummies!](https://medium.com/kotlin-academy/kotlin-scope-functions-for-dummies-cb8c8970b8d9?source=rss-8b2f28edbdea------2)
 <!-- MEDIUM-POSTS:END -->
 
 ---
